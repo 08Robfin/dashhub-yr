@@ -21,7 +21,19 @@ The conditions tile shows a forecast for the current hour. Temperatures support 
 
 ## Screenshots
 
-The widgets in DashHub 0.4.2 with live data for Trondheim. See the [dark layout](docs/screenshots/nest-hub-dark.png), [light layout](docs/screenshots/nest-hub-light.png), and [portrait phone layout](docs/screenshots/phone-light.png).
+Yr widgets showing MET Norway forecasts for Trondheim in DashHub 0.4.2.
+
+### Dark dashboard
+
+![Six Yr widgets in the dark DashHub theme](docs/screenshots/dashboard-dark.png)
+
+### Light dashboard
+
+![Six Yr widgets in the light DashHub theme](docs/screenshots/dashboard-light.png)
+
+### Portrait phone layout
+
+![Yr widgets in the light DashHub theme on a phone](docs/screenshots/phone-light.png)
 
 ## Install and set up
 
